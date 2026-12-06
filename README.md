@@ -93,7 +93,7 @@ $ pedro --status --now
 | **Guia Elixo** | academic | Docs · e-waste disposal guide | [↗](https://github.com/pedroiff0/guia-elixo) |
 | **Numerical Methods** *(archived)* | academic | Python · NumPy · CI · Docs | [↗](https://github.com/pedroiff0/calculo-numerico) |
 
-<sub><img src="https://api.iconify.design/mdi/lock.svg?color=%23e06c75" width="14" valign="middle" /> Public repositories only (6 of 29 in total, besides this profile). Private and active, mentioned only: ReLaTeX, Models (the ReLaTeX templates), Academic System, Zênite (finance), Rumo (travel), Dashboard Life, Researcher Hub, Anomaly Detection, Verde Menta, Digital Electronics, Cavil Docs and hardcore-life. Private and archived: Manuscript, Provas Editor, Rateio, Evaluation System, Academic Web, Manga Reader, Worksheets, SpectraViewer, awesome-skills, meu-setup and portfolio v1.</sub>
+<sub><img src="https://api.iconify.design/mdi/lock.svg?color=%23e06c75" width="14" valign="middle" /> Public repositories only (6 of 29 in total, besides this profile). Private and active, mentioned only: ReLaTeX, Models (the ReLaTeX templates), Academic System, Zênite (finance), Rumo (travel), Dashboard Life, Researcher Hub, Anomaly Detection, Verde Menta, Digital Electronics, Cavil Docs and hardcore-life. Private and archived: Manuscript, Texprova, Custeio, Evaluation System, Academic Web, Manga Reader, Worksheets, SpectraViewer, awesome-skills, meu-setup and portfolio v1.</sub>
 
 <sub><img src="https://api.iconify.design/mdi/star-four-points.svg?color=%23c678dd" width="14" valign="middle" /> Full list (public and private) on the <a href="https://pedroiff0.github.io/portfolio/">portfolio</a> and <a href="https://www.phrandrade.com/">official site</a>.</sub>
 
