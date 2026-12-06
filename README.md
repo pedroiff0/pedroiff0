@@ -89,16 +89,11 @@ $ pedro --status --now
 | **Baton** | software | Python · Swift/AppKit · pdf.js · Tailscale | [↗](https://github.com/pedroiff0/baton) |
 | **quartz-site** | software | Quartz · Obsidian · TypeScript · Actions | [↗](https://github.com/pedroiff0/quartz-site) |
 | **Portfolio** | software | HTML · CSS · JS · Python (Markdown → site) | [↗](https://github.com/pedroiff0/portfolio) |
-| **awesome-skills** | software | Claude Code · Skills · MCP | [↗](https://github.com/pedroiff0/awesome-skills) |
-| **meu-setup** | software | Shell · Linux/Windows/macOS installer | [↗](https://github.com/pedroiff0/meu-setup) |
-| **projeto-profissional** | software | Node · Express · MongoDB · JWT (template) | [↗](https://github.com/pedroiff0/projeto-profissional) |
-| **SpectraViewer** | research | Python · FITS · Matplotlib (GALAH DR4) | [↗](https://github.com/pedroiff0/spectraviewer) |
 | **CV (résumé)** | academic | LaTeX · altacv · PT/EN/ES/FR | [↗](https://github.com/pedroiff0/cv) |
-| **Numerical Methods** | academic | Python · NumPy · CI · Docs | [↗](https://github.com/pedroiff0/calculo-numerico) |
-| **Worksheets** | academic | LaTeX · siunitx | [↗](https://github.com/pedroiff0/formularios) |
-| **devops-guide** | personal | Docs · TypeScript · Actions | [↗](https://github.com/pedroiff0/devops-guide) |
+| **Guia Elixo** | academic | Docs · e-waste disposal guide | [↗](https://github.com/pedroiff0/guia-elixo) |
+| **Numerical Methods** *(archived)* | academic | Python · NumPy · CI · Docs | [↗](https://github.com/pedroiff0/calculo-numerico) |
 
-<sub><img src="https://api.iconify.design/mdi/lock.svg?color=%23e06c75" width="14" valign="middle" /> Public repositories only (11 of 34 in total, besides this profile). Private ones, mentioned only: ReLaTeX, Academic System, Evaluation System (+ Professors and Concurseiro modules), Zênite (finance), Rumo (travel), Custos App, Dashboard Life, Researcher Hub, Anomaly Detection, Manga Reader, tg-agent-bridge, Verde Menta suite (Caixas, Controle de Estoque, Levantamento de Estoque, Planilhador), Models, hardcore-life and portfolio v1.</sub>
+<sub><img src="https://api.iconify.design/mdi/lock.svg?color=%23e06c75" width="14" valign="middle" /> Public repositories only (6 of 29 in total, besides this profile). Private and active, mentioned only: ReLaTeX, Models (the ReLaTeX templates), Academic System, Zênite (finance), Rumo (travel), Dashboard Life, Researcher Hub, Anomaly Detection, Verde Menta, Digital Electronics, Cavil Docs and hardcore-life. Private and archived: Manuscript, Provas Editor, Rateio, Evaluation System, Academic Web, Manga Reader, Worksheets, SpectraViewer, awesome-skills, meu-setup and portfolio v1.</sub>
 
 <sub><img src="https://api.iconify.design/mdi/star-four-points.svg?color=%23c678dd" width="14" valign="middle" /> Full list (public and private) on the <a href="https://pedroiff0.github.io/portfolio/">portfolio</a> and <a href="https://www.phrandrade.com/">official site</a>.</sub>
 
