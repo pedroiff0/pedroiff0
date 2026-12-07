@@ -5,7 +5,7 @@
 ---
 
 ## 1. Visão Geral
-- **Repositório:** `pedroiff0/pedroiff0` (`~/Repositorios/pessoal/pedroiff0`).
+- **Repositório:** `pedroiff0/pedroiff0` (`~/Repositorios/01-projetos/pessoal/pedroiff0`).
 - **Propósito:** Página de apresentação pública do perfil GitHub de Pedro Iff (`README.md`), badges de tecnologias, estatísticas e animação do gráfico de contribuições (Snake SVG).
 
 ---
